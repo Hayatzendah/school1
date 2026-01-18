@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Scroll margin for sticky navigation offset */
+/* Header (~80px) + in-page nav (~80px) = 160px */
+section {
+  scroll-margin-top: 160px;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
